@@ -1,4 +1,4 @@
-# MedBridge
+# MedBridgeCare
 
 **Rural Healthcare Consultation Platform (RHCP)**
 
